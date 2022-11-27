@@ -17,10 +17,7 @@ That's how your `addons` folder should look like now.
 ![image](https://user-images.githubusercontent.com/58263600/204152202-2b9e7eeb-0a28-4212-9d9d-ae0c4c2a090d.png)  
 # Activating the plugin
 After you've got everything set-up the last thing to do is to launch the plugin.  
-1. On the top-left in your editor, there's a button called **Project**, click it and open **Project Settings**  
-![image](https://user-images.githubusercontent.com/58263600/204152516-86e13d51-55f4-47a7-98cd-832f6d31429c.png)  
-Then go to `Plugins` tab.  
-![image](https://user-images.githubusercontent.com/58263600/204152540-df18ae19-4013-4bff-9e4e-b7f721f5b35c.png)
+1. On the top-left in your editor, there's a button called **Project**, click it and open **Project Settings**. Then go to `Plugins` tab.  
 2. Check `Enable` on **Live Collaboration**  
-![image](https://user-images.githubusercontent.com/58263600/204152561-1ab7f725-42fe-4633-b8ea-c6bf70da7368.png)
+![](https://github.com/Wolfyxon/godot-live-collaboration/raw/main/.github/images/tutorial_enabling.gif?raw=true)
 
