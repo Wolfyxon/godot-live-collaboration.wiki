@@ -4,3 +4,7 @@ Every router has other GUI so I can't put every possible combination here. Howev
 https://portforward.com/router.htm
 
 # Method 2:
+If you are unable to open ports in your router, you can use tunnels that will forward your connections to the internet.  
+**Here's a list of tunnel services I used**
+* https://localtonet.com
+(if you know any other good services, let me know)
