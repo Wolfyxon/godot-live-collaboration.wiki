@@ -44,11 +44,18 @@ https://www.zerotier.com/
   
   ### Connecting to the network
   To do so, you will need the network id, it can be found next to the network on the list.
+
+  #### Windows
+  On the bottom-right of your screen you should see an orange icon. Right click on it
+
   #### Linux
   ```
   sudo zerotier-cli join <network id>
   ```
   If you see `0 join connection failed` check your ID and see if the service is running.
+ 
+  Now, you should be able to see yourself in the **Members** section.
+  ![image](https://user-images.githubusercontent.com/58263600/204309322-5d1a8753-628d-4a59-88bd-b30fab62004e.png)
 
   
 
