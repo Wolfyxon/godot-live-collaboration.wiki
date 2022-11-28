@@ -64,7 +64,8 @@ You are now connected!
  
   **Now, you should be able to see yourself in the **Members** section.**
   ![image](https://user-images.githubusercontent.com/58263600/204309322-5d1a8753-628d-4a59-88bd-b30fab62004e.png)
-
+### Summary
+Now, other users in the network will be able to ping and connect to your open ports using your local IP address which can be found in the **Members** section. For more information, go to the ZeroTier website or [create an issue](https://github.com/Wolfyxon/godot-live-collaboration/issues).
   
 
 </details>
