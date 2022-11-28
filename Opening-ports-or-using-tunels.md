@@ -11,11 +11,46 @@ ZeroTier, creates a virtual wifi network on it's servers. Every client can acces
 In my opinion it's the best solution (and it's free).  
 https://www.zerotier.com/
 <details>
-  <summary>Spoiler warning</summary>
+  <summary>Tutorial</summary>
   
   ### Creating a network
   First, go to https://my.zerotier.com/ and log in. After that click **Create network** (if you don't have one yet).  
-  ![image](https://user-images.githubusercontent.com/58263600/204222415-669a0895-2316-458c-afe4-44c73cf8b6b3.png)
+  ![image](https://user-images.githubusercontent.com/58263600/204222415-669a0895-2316-458c-afe4-44c73cf8b6b3.png)  
+  After that, you can configure it to your needs.
+  ### Downloading zerotier
+  All downloads for Windows and Mac can be found [here](https://www.zerotier.com/download/), but if you're using Linux you can just download ZeroTier in your terminal.  
+  Arch:
+  ```
+  sudo pacman -S zerotier-one
+  ```
+  Snap
+  ```
+  sudo snap install zerotier
+  ```  
+  Debian
+  ```
+  curl -s https://install.zerotier.com | sudo bash
+  ```  
+  Or you can compile it yourself https://github.com/zerotier/ZeroTierOne
+  After that, open your terminal, start and enable all the required services.
+  Systemd (Arch)
+  ```
+  systemctl enable zerotier-one.service && systemctl start zerotier-one.service
+  ```
+  Service (Debian)
+  ```
+  service enable zerotier-one.service && service start zerotier-one.service
+  ```  
+  
+  ### Connecting to the network
+  To do so, you will need the network id, it can be found next to the network on the list.
+  #### Linux
+  ```
+  sudo zerotier-cli join <network id>
+  ```
+  If you see `0 join connection failed` check your ID and see if the service is running.
+
+  
 
 </details>
 
