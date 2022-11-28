@@ -7,7 +7,7 @@ https://portforward.com/router.htm
 If you are unable to open ports in your router, you can use tunnels that will forward your connections to the internet.  
 Ngrok is pretty good but it sadly doesn't support UDP packets. 
 ## ZeroTier One
-ZeroTier, creates a virtual wifi network on it's servers. Every client can access each others' open ports.
+ZeroTier, creates a virtual wifi network on it's servers. It's not a tunneling service, you can't open your ports to the entire internet, but you can open them to people in your remote virtual network. Every client can access each others' open ports without having to be in the same wifi network.
 In my opinion it's the best solution (and it's free).  
 https://www.zerotier.com/
 <details>
