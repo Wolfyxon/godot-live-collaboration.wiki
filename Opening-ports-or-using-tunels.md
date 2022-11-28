@@ -35,12 +35,13 @@ https://www.zerotier.com/
   After that, open your terminal, start and enable all the required services.
   Systemd (Arch)
   ```
-  systemctl enable zerotier-one.service && systemctl start zerotier-one.service
+  ystemctl start zerotier-one.service
   ```
   Service (Debian)
   ```
-  service enable zerotier-one.service && service start zerotier-one.service
+  service start zerotier-one.service
   ```  
+  ⚠️ **If you want to use `enable` so the service will start with your PC, make sure to always leave the network or you will connect to it every time leaving your machine vulnerable.**
   
   ### Connecting to the network
   To do so, you will need the network id, it can be found next to the network on the list.
@@ -61,7 +62,16 @@ You are now connected!
   sudo zerotier-cli join <network id>
   ```
   If you see `0 join connection failed` check your ID and see if the service is running.  
- 
+  To leave network, type:
+  ```
+  sudo zerotier-cli leave <network id>
+  ```  
+  You can see your currently connected networks by running  
+  ```
+  sudo zerotier-cli info
+  ```
+
+
   **Now, you should be able to see yourself in the **Members** section.**
   ![image](https://user-images.githubusercontent.com/58263600/204309322-5d1a8753-628d-4a59-88bd-b30fab62004e.png)
 ### Summary
