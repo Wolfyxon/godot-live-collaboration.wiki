@@ -31,7 +31,7 @@ https://www.zerotier.com/
   ```
   curl -s https://install.zerotier.com | sudo bash
   ```  
-  Or you can compile it yourself https://github.com/zerotier/ZeroTierOne
+  Or you can compile it yourself https://github.com/zerotier/ZeroTierOne  
   After that, open your terminal, start and enable all the required services.
   Systemd (Arch)
   ```
@@ -46,15 +46,23 @@ https://www.zerotier.com/
   To do so, you will need the network id, it can be found next to the network on the list.
 
   #### Windows
-  On the bottom-right of your screen you should see an orange icon. Right click on it
+  On the bottom-right of your screen, click the arrow to open an menu. You should see an orange icon. Right click on it.  
+![image](https://user-images.githubusercontent.com/58263600/204311451-fb68eb0c-4178-4e5b-85c8-b5760882b527.png)  
+Then press join network.  
+![image](https://user-images.githubusercontent.com/58263600/204311540-f97b7ce1-4ebc-49a0-97a2-6a982a3f9991.png)  
+A window will pop-up, you have to type the network ID here and press **join**.  
+![image](https://user-images.githubusercontent.com/58263600/204311929-3d663c92-8e6d-4f95-b5f6-bbacd98bf476.png)  
+You are now connected!  
+![image](https://user-images.githubusercontent.com/58263600/204312192-b590e130-36ee-4660-846a-043539026f75.png)
+
 
   #### Linux
   ```
   sudo zerotier-cli join <network id>
   ```
-  If you see `0 join connection failed` check your ID and see if the service is running.
+  If you see `0 join connection failed` check your ID and see if the service is running.  
  
-  Now, you should be able to see yourself in the **Members** section.
+  **Now, you should be able to see yourself in the **Members** section.**
   ![image](https://user-images.githubusercontent.com/58263600/204309322-5d1a8753-628d-4a59-88bd-b30fab62004e.png)
 
   
