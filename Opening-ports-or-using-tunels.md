@@ -5,6 +5,23 @@ https://portforward.com/router.htm
 
 # Method 2: tunnels
 If you are unable to open ports in your router, you can use tunnels that will forward your connections to the internet.  
-**Here's a list of tunnel services I used**
-* https://localtonet.com
-(if you know any other good services, let me know)
+Ngrok is pretty good but it sadly doesn't support UDP packets. 
+## ZeroTier One
+ZeroTier, creates a virtual wifi network on it's servers. Every client can access each others' open ports.
+In my opinion it's the best solution (and it's free).  
+https://www.zerotier.com/
+<details>
+  <summary>Spoiler warning</summary>
+  
+  ### Creating a network
+  First, go to https://my.zerotier.com/ and log in. After that click **Create network** (if you don't have one yet).  
+  ![image](https://user-images.githubusercontent.com/58263600/204222415-669a0895-2316-458c-afe4-44c73cf8b6b3.png)
+
+</details>
+
+
+## localtonet
+It's the only actual tunneling service I found that supports UDP, however it's limited to 1GB/month and has bad performance.  
+https://localtonet.com
+
+**(if you know any other good services, let me know)**
