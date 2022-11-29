@@ -27,7 +27,7 @@ https://www.zerotier.com/
   ```
   sudo snap install zerotier
   ```  
-  Debian
+  Other
   ```
   curl -s https://install.zerotier.com | sudo bash
   ```  
