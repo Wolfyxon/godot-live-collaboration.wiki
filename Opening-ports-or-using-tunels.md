@@ -32,10 +32,10 @@ https://www.zerotier.com/
   curl -s https://install.zerotier.com | sudo bash
   ```  
   Or you can compile it yourself https://github.com/zerotier/ZeroTierOne  
-  After that, open your terminal, start and enable all the required services.
+  After that, open your terminal, start and start all the required services.
   Systemd (Arch)
   ```
-  ystemctl start zerotier-one.service
+  systemctl start zerotier-one.service
   ```
   Service (Debian)
   ```
